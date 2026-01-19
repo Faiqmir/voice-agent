@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Voice Agent (Groq)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Voice Assistant</h1>
+            <div class="status-badge" id="status-badge">Ready</div>
+        </header>
+
+        <main>
+            <div class="visualizer-container">
+                <div class="orb" id="orb"></div>
+                <div class="waves" id="waves">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+
+            <div class="interaction-area">
+                <p id="caption-text" class="caption">Click Start to begin</p>
+            </div>
+
+            <!-- Settings Area for API Key -->
+            <div class="settings-area">
+                <input type="password" id="api-key-input" placeholder="Enter Groq API Key (gsk_...)" />
+            </div>
+        </main>
+
+        <footer>
+            <button id="start-btn" class="control-btn">
+                <span class="icon">Microphone</span>
+                Start Conversation
+            </button>
+            <button id="stop-btn" class="control-btn hidden">
+                <span class="icon">Stop</span>
+                Stop
+            </button>
+        </footer>
+    </div>
+
+    <script src="script.js?v=2"></script>
+</body>
+
+</html>

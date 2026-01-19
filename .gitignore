@@ -1,0 +1,11 @@
+# System and Dependencies
+node_modules/
+.DS_Store
+*.log
+.env
+
+# Project specific items to ignore (Secrets/Test Data)
+response.json
+test_vapi.js
+get_org_id.js
+read_response.js
